@@ -1,0 +1,37 @@
+{
+	"network": {
+		"allowedDomains": [],
+		"deniedDomains": [],
+		"allowAllUnixSockets": true
+	},
+	"filesystem": {
+		"denyRead": [
+			"/home/gideon/.vscode/tmp/tmp_vscode_1/vscode-sandbox-settings-c8528d89-0f8a-4a0e-bdea-79f9fdcef523.json",
+			"/home/gideon"
+		],
+		"allowRead": [
+			"/home/gideon/.gitconfig",
+			"/home/gideon/.config/gh/config.yml",
+			"/home/gideon/.config/git/config",
+			"/home/gideon/.gitignore",
+			"/home/gideon/.gitignore_global",
+			"/home/gideon/.config/git/ignore",
+			"/home/gideon/.config/git/attributes",
+			"/home/gideon/.gnupg",
+			"/usr/share/code/resources/app",
+			"/usr/share/code/code",
+			"/usr/share/code",
+			"/home/gideon/.config/Code/User/workspaceStorage/bc781166771986874788c8104ff0e3ca",
+			"/home/gideon/Projects/React/Javascript/react-training/my-react-app",
+			"/home/gideon/.vscode/tmp/tmp_vscode_1"
+		],
+		"allowWrite": [
+			"/home/gideon/Projects/React/Javascript/react-training/my-react-app",
+			"/home/gideon/.vscode/tmp/tmp_vscode_1",
+			"/home/gideon/.config/Code/User/workspaceStorage/bc781166771986874788c8104ff0e3ca",
+			"/home/gideon/.gnupg"
+		],
+		"denyWrite": []
+	},
+	"enableWeakerNestedSandbox": false
+}
